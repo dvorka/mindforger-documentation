@@ -55,6 +55,10 @@ Format:
 * [source](NOTE_TAKING_BPS.md)
 * [output](note-taking-best-practices.html)
 
+### Semantic Memory
+* [source](SEMANTIC_MEMORY.md)
+* [output](semantic-memory.html)
+
 ### ---
 
 ### FAQs

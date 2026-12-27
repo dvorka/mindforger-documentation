@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<rect x="1" y="1" width="998" height="468" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">A query is a claim with blanks</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">MindForger finds everything that fits into the blanks. The same variable must have the same value everywhere.</text>
+<rect x="32" y="92" width="936" height="44" rx="9" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2"/>
+<text x="500.0" y="119.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="19" fill="#22303c" text-anchor="middle" xml:space="preserve">?book IS book,  ?book WRITTEN-BY ?who,  ?who HAS born: ?date</text>
+<text x="32" y="170" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">PATTERN</text>
+<rect x="32" y="184" width="150" height="42" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="107.0" y="210.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">book</text>
+<rect x="282" y="184" width="240" height="42" rx="9" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="402.0" y="210.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">?book</text>
+<rect x="652" y="184" width="164" height="42" rx="9" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="734.0" y="210.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">?who</text>
+<rect x="860" y="184" width="108" height="42" rx="9" fill="#ffffff" stroke="#7b3fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="914.0" y="210.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve">?date</text>
+<polyline points="282.0,205.0 192.0,205.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="184.0,205.0 194.0,209.5 194.0,200.5" fill="#c77700"/>
+<text x="232" y="197" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#c77700" text-anchor="middle" font-weight="bold" xml:space="preserve">IS</text>
+<polyline points="522.0,205.0 642.0,205.0" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="650.0,205.0 640.0,200.5 640.0,209.5" fill="#008c00"/>
+<text x="586" y="197" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>
+<polyline points="816.0,205.0 850.0,205.0" fill="none" stroke="#7b3fa0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="858.0,205.0 848.0,200.5 848.0,209.5" fill="#7b3fa0"/>
+<text x="837" y="197" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="13" fill="#7b3fa0" text-anchor="middle" xml:space="preserve">born</text>
+<text x="32" y="268" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">DATA</text>
+<rect x="32" y="282" width="150" height="42" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="107.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">book</text>
+<rect x="282" y="282" width="240" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="402.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Thinking, Fast ...</text>
+<rect x="652" y="282" width="164" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="734.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">D. Kahneman</text>
+<rect x="860" y="282" width="108" height="42" rx="9" fill="#ffffff" stroke="#7b3fa0" stroke-width="2"/>
+<text x="914.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve">1934-03-05</text>
+<polyline points="282.0,303.0 192.0,303.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="184.0,303.0 194.0,307.5 194.0,298.5" fill="#c77700"/>
+<text x="232" y="295" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#c77700" text-anchor="middle" font-weight="bold" xml:space="preserve">IS</text>
+<polyline points="522.0,303.0 642.0,303.0" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="650.0,303.0 640.0,298.5 640.0,307.5" fill="#008c00"/>
+<text x="586" y="295" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>
+<polyline points="816.0,303.0 850.0,303.0" fill="none" stroke="#7b3fa0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="858.0,303.0 848.0,298.5 848.0,307.5" fill="#7b3fa0"/>
+<text x="837" y="295" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="13" fill="#7b3fa0" text-anchor="middle" xml:space="preserve">born</text>
+<rect x="32" y="350" width="150" height="42" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="107.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">book</text>
+<rect x="282" y="350" width="240" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="402.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Nudge</text>
+<rect x="652" y="350" width="164" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="734.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">R. Thaler</text>
+<rect x="860" y="350" width="108" height="42" rx="9" fill="#ffffff" stroke="#7b3fa0" stroke-width="2"/>
+<text x="914.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve">missing</text>
+<polyline points="282.0,371.0 192.0,371.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="184.0,371.0 194.0,375.5 194.0,366.5" fill="#c77700"/>
+<text x="232" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#c77700" text-anchor="middle" font-weight="bold" xml:space="preserve">IS</text>
+<polyline points="522.0,371.0 642.0,371.0" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="650.0,371.0 640.0,366.5 640.0,375.5" fill="#008c00"/>
+<text x="586" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>
+<polyline points="816.0,371.0 850.0,371.0" fill="none" stroke="#7b3fa0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="858.0,371.0 848.0,366.5 848.0,375.5" fill="#7b3fa0"/>
+<text x="837" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="13" fill="#7b3fa0" text-anchor="middle" xml:space="preserve">born</text>
+<text x="976" y="304" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve"></text>
+<text x="32" y="432" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">RESULT</text>
+<text x="110" y="432" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="start" xml:space="preserve">1 row: Thinking, Fast and Slow. Nudge does not fit - nobody wrote down when its author was born.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect x="1" y="1" width="998" height="618" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">From a Notebook with 3 Notes to a graph</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">What you wrote as text (left) and what you said about it by 6 relationships and 5 attributes (right)</text>
+<rect x="32" y="94" width="300" height="494" rx="10" fill="#fbfcfd" stroke="#c9d2da" stroke-width="2"/>
+<text x="52" y="122" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" font-weight="bold" xml:space="preserve">books.md</text>
+<text x="52" y="156" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve"># Books</text>
+<text x="52" y="183" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">Books I read.</text>
+<text x="52" y="210" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve"></text>
+<text x="52" y="237" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">## Thinking, Fast and Slow</text>
+<text x="52" y="264" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">Two systems drive the</text>
+<text x="52" y="291" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">way we think.</text>
+<text x="52" y="318" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve"></text>
+<text x="52" y="345" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">## Nudge</text>
+<text x="52" y="372" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">Small changes of choices</text>
+<text x="52" y="399" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">help people to decide,</text>
+<text x="52" y="426" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">see [Thinking, Fast ...</text>
+<text x="52" y="453" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve"></text>
+<text x="52" y="480" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">## Daniel Kahneman</text>
+<text x="52" y="507" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">Psychologist, Nobel Prize</text>
+<text x="52" y="534" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">in Economics 2002.</text>
+<rect x="500" y="100" width="120" height="40" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="560.0" y="125.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">cls/book</text>
+<rect x="812" y="100" width="130" height="40" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="877.0" y="125.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">cls/person</text>
+<rect x="368" y="196" width="270" height="128" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
+<rect x="368" y="196" width="270" height="50" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
+<text x="503.0" y="217" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Thinking, Fast and Slow</text>
+<text x="503.0" y="236" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/thinking-fast-and-slow</text>
+<text x="382" y="270" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">rating: 5</text>
+<text x="382" y="292" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">pages: 499</text>
+<text x="382" y="314" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">finished: 2026-03-14</text>
+<rect x="368" y="436" width="250" height="84" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
+<rect x="368" y="436" width="250" height="50" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
+<text x="493.0" y="457" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Nudge</text>
+<text x="493.0" y="476" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/nudge</text>
+<text x="382" y="510" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">pages: 293</text>
+<rect x="760" y="250" width="214" height="84" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
+<rect x="760" y="250" width="214" height="50" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
+<text x="867.0" y="271" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Daniel Kahneman</text>
+<text x="867.0" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/daniel-kahneman</text>
+<text x="774" y="324" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">born: 1934-03-05</text>
+<rect x="760" y="496" width="214" height="50" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="867.0" y="517" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">(free entity)</text>
+<text x="867.0" y="536" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">person/richard-thaler</text>
+<polyline points="530.0,196.0 549.0,149.4" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="552.0,142.0 544.1,149.6 552.4,153.0" fill="#c77700"/>
+<text x="516" y="174" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#c77700" text-anchor="end" font-weight="bold" xml:space="preserve">IS</text>
+<polyline points="368.0,461.0 350.0,461.0 350.0,120.0 490.0,120.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="498.0,120.0 488.0,115.5 488.0,124.5" fill="#c77700"/>
+<text x="400" y="113" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#c77700" text-anchor="middle" font-weight="bold" xml:space="preserve">IS</text>
+<polyline points="867.0,250.0 875.3,150.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="876.0,142.0 870.7,151.6 879.6,152.4" fill="#c77700"/>
+<text x="886" y="204" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#c77700" text-anchor="start" font-weight="bold" xml:space="preserve">IS</text>
+<polyline points="638.0,250.0 750.2,274.3" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="758.0,276.0 749.1,269.5 747.2,278.3" fill="#008c00"/>
+<text x="699" y="240" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>
+<polyline points="618.0,456.0 690.0,456.0 754.3,333.1" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="758.0,326.0 749.4,332.8 757.3,337.0" fill="#008c00"/>
+<rect x="671.9" y="427.2" width="49.2" height="17.4" fill="#fff"/>
+<text x="716" y="440" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="end" font-weight="bold" xml:space="preserve">CITES</text>
+<polyline points="618.0,480.0 750.3,519.7" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="758.0,522.0 749.7,514.8 747.1,523.4" fill="#008c00"/>
+<text x="684" y="530" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>
+</svg>

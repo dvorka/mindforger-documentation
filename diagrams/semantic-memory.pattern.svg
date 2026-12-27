@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<rect x="1" y="1" width="998" height="468" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Query  &gt;  Ontology  &gt;  Data</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">Start with the question. It tells you which words you need, and the words tell you what to write down.</text>
+<rect x="32" y="96" width="292" height="268" rx="12" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2"/>
+<circle cx="64" cy="130" r="17" fill="#7b3fa0"/>
+<text x="64" y="136" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold" xml:space="preserve">1</text>
+<text x="92" y="127" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">QUERY</text>
+<text x="92" y="148" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">What do I want to ask?</text>
+<rect x="48" y="168" width="260" height="178" rx="8" fill="#ffffff" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="60" y="200" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Which books did</text>
+<text x="60" y="230" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Daniel Kahneman write?</text>
+<text x="60" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve"></text>
+<text x="60" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">?b WRITTEN-BY</text>
+<text x="60" y="320" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  books/daniel-kahneman</text>
+<polyline points="326.0,230.0 344.0,230.0" fill="none" stroke="#7b3fa0" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="352.0,230.0 342.0,225.5 342.0,234.5" fill="#7b3fa0"/>
+<rect x="354" y="96" width="292" height="268" rx="12" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<circle cx="386" cy="130" r="17" fill="#c77700"/>
+<text x="386" y="136" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold" xml:space="preserve">2</text>
+<text x="414" y="127" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#c77700" text-anchor="start" font-weight="bold" xml:space="preserve">ONTOLOGY</text>
+<text x="414" y="148" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">Which words do I need?</text>
+<rect x="370" y="168" width="260" height="178" rx="8" fill="#ffffff" stroke="#c77700" stroke-width="1.5"/>
+<text x="382" y="200" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">relationship type</text>
+<text x="382" y="230" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  WRITTEN-BY</text>
+<text x="382" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">classes</text>
+<text x="382" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  book, person</text>
+<text x="382" y="320" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">attribute  rating</text>
+<polyline points="648.0,230.0 666.0,230.0" fill="none" stroke="#c77700" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="674.0,230.0 664.0,225.5 664.0,234.5" fill="#c77700"/>
+<rect x="676" y="96" width="292" height="268" rx="12" fill="#e8f5e6" stroke="#008c00" stroke-width="2"/>
+<circle cx="708" cy="130" r="17" fill="#008c00"/>
+<text x="708" y="136" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold" xml:space="preserve">3</text>
+<text x="736" y="127" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">DATA</text>
+<text x="736" y="148" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">What do I write down?</text>
+<rect x="692" y="168" width="260" height="178" rx="8" fill="#ffffff" stroke="#008c00" stroke-width="1.5"/>
+<text x="704" y="200" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Thinking, Fast and Slow</text>
+<text x="704" y="230" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  IS book</text>
+<text x="704" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  WRITTEN-BY</text>
+<text x="704" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">    books/daniel-kahneman</text>
+<text x="704" y="320" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  rating: 5</text>
+<polyline points="822.0,366.0 822.0,420.0 178.0,420.0 178.0,376.0" fill="none" stroke="#7b3fa0" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="178.0,368.0 173.5,378.0 182.5,378.0" fill="#7b3fa0"/>
+<text x="500" y="408" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#7b3fa0" text-anchor="middle" xml:space="preserve">run the query: is something missing? improve the data, then ask the next question</text>
+</svg>
