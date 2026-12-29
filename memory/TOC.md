@@ -194,6 +194,7 @@
         * [Datasets: what do the columns mean?](SEMANTIC_MEMORY.md#datasets--what-do-the-columns-mean)
         * [Project: what can delay the release?](SEMANTIC_MEMORY.md#project--what-can-delay-the-release)
         * [Study notes: classify a whole branch](SEMANTIC_MEMORY.md#study-notes--classify-a-whole-branch)
+        * [Methods: steps and algorithms](SEMANTIC_MEMORY.md#methods--steps-and-algorithms)
         * [Gifts: things from checkbox lists](SEMANTIC_MEMORY.md#gifts--things-from-checkbox-lists)
         * [Meeting minutes: who was where?](SEMANTIC_MEMORY.md#meeting-minutes--who-was-where)
     * [Ontology](SEMANTIC_MEMORY.md#ontology)

@@ -30,6 +30,7 @@ Table of contents:
     * [Datasets: what do the columns mean?](#datasets--what-do-the-columns-mean)
     * [Project: what can delay the release?](#project--what-can-delay-the-release)
     * [Study notes: classify a whole branch](#study-notes--classify-a-whole-branch)
+    * [Methods: steps and algorithms](#methods--steps-and-algorithms)
     * [Gifts: things from checkbox lists](#gifts--things-from-checkbox-lists)
     * [Meeting minutes: who was where?](#meeting-minutes--who-was-where)
 * [Ontology](#ontology)
@@ -428,6 +429,66 @@ Notebook *Machine Learning* has many metrics. You do not have to describe them o
 
 **Value:** a few decisions describe the whole branch, and Notes you add to it later are classified automatically.
 Without `EXCLUDES`, *How to choose a metric* would be listed among the metrics, and its direction would be missing.
+
+
+## Methods: steps and algorithms <!-- Metadata: type: Note; created: 2026-12-29 12:00:00; reads: 1; read: 2026-12-29 12:00:00; revision: 1; modified: 2026-12-29 12:00:00; -->
+A recipe, an evaluation procedure or a way to solve the Rubik cube is a **method**: ordered steps which lead to a goal.
+Notebook *Rubik cube* (`rubik.md`) shows how to describe it:
+
+![Methods, steps and algorithms](SEMANTIC_MEMORY.methods.png)
+
+**The principle: a step is a *use*, an algorithm is a *thing*.** Being the 8th belongs to the step, the moves belong to the
+algorithm. That is why more steps can share one algorithm, and a step can use a whole other method.
+
+**1. Query**
+
+| Question | Query | Result |
+| --- | --- | --- |
+| Which methods solve 3x3? | `?m IS solving-method, ?m SOLVES puzzle/3x3` | 3x3 Corners First |
+| What are its steps? | `?s PART-OF rubik/3x3-corners-first, ?s HAS step-number: ?n` | 12 steps, click the column `n` to sort them |
+| Which algorithms do I have to learn for it? | `?m SOLVES puzzle/3x3, ?s PART-OF ?m, ?s USES ?a, ?a IS algorithm` | Sune, Romance, Rimmer, Mumínek |
+| Where do I use Rimmer? | `?m IS method, ?s PART-OF ?m, ?s USES rubik/rimmer` | steps 8 and 11 |
+| Which methods are built on another one? | `?s PART-OF ?m, ?s USES ?sub, ?sub IS method` | 4x4 Beginner, by its step *Solve as 3x3* |
+| Where am I under 80 s? | `?m IS method, ?m HAS pb < 80 s` | 3x3 Corners First |
+
+**2. Ontology**
+
+| Term | Kind | What to say about it |
+| --- | --- | --- |
+| `method` | class | `EXPECTS SOLVES` |
+| `solving-method` | class | `EXTENDS method` |
+| `method-step` | class | `EXPECTS step-number` - it is a **part** of a method, not a kind of it, so no `EXTENDS` |
+| `algorithm` | class | |
+| `SOLVES` | relationship type | `reverse: SOLVED-BY` |
+| `step-number` | attribute | `datatype: number` |
+| `pb` | attribute | personal best, `datatype: quantity`, `unit: s` |
+
+`PART-OF` and `USES` are [standard terms](#standard-terms).
+
+**3. Data** - the method is a Note and its steps are the Notes below it. Most is said once, by the [anchor](#anchors--classify-a-branch):
+
+| Note | Claims |
+| --- | --- |
+| *3x3 Corners First* | `IS solving-method`, `SOLVES puzzle/3x3`, `pb: 65 s` <br/> `children-are: method-step` <br/> `children-claim: PART-OF rubik/3x3-corners-first` |
+| its step *Yellow tooth orientation* | `step-number: 8`, `USES rubik/rimmer` |
+| *Algorithms*, the parent of *Rimmer* | `children-are: algorithm` |
+
+**Best practices:**
+
+* **Method is a Note**, not a Notebook - anchors work only on Notes.
+* **Goal is a free entity** like `puzzle/3x3`, so that methods from any Notebook can share it.
+* **Order your Notes, then number them** - `NEXT` is [generated](#generated-terms) from the order, `step-number` is for sorting.
+  Check the numbers when you insert a step.
+* **Say `SOLVES` on the method**, never in `children-claim` of a parent Note - each step and algorithm would solve the cube too.
+* **Only steps below the method** - put remarks to its text, or use `EXCLUDES`.
+* **Create a Note for an algorithm** only if it is shared, has a name, or you want to train it. Moves and special cases stay in the text.
+* **Link is not enough** - a link in the text says *mentioned here*, `USES` says that the step needs it.
+
+The same pattern works for other methods, too:
+
+![One pattern for all methods](SEMANTIC_MEMORY.methods-pattern.png)
+
+**Value:** you describe an algorithm once and see everywhere it is used, what you have to learn, and which methods build on others.
 
 
 ## Gifts: things from checkbox lists <!-- Metadata: type: Note; created: 2026-12-27 12:00:00; reads: 1; read: 2026-12-27 12:00:00; revision: 1; modified: 2026-12-27 12:00:00; -->

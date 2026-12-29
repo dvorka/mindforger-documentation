@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="474" viewBox="0 0 1000 474">
+<rect x="1" y="1" width="998" height="472" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">One pattern for all methods</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">Only the class of the method, its goal and the things it uses change</text>
+<text x="117.5" y="112" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="middle" font-weight="bold" xml:space="preserve">GOAL</text>
+<text x="372.5" y="112" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#1f7fc0" text-anchor="middle" font-weight="bold" xml:space="preserve">METHOD</text>
+<text x="627.5" y="112" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#1f7fc0" text-anchor="middle" font-weight="bold" xml:space="preserve">STEP</text>
+<text x="882.5" y="112" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">THING</text>
+<rect x="32" y="130" width="171" height="70" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="117.5" y="160" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">3x3 cube</text>
+<text x="117.5" y="183" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">puzzle</text>
+<rect x="287" y="130" width="171" height="70" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="372.5" y="160" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">3x3 Corners First</text>
+<text x="372.5" y="183" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">solving-method</text>
+<rect x="542" y="130" width="171" height="70" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="627.5" y="160" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">8 Yellow tooth</text>
+<text x="627.5" y="183" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">method-step</text>
+<rect x="797" y="130" width="171" height="70" rx="9" fill="#e8f3e6" stroke="#008c00" stroke-width="2"/>
+<text x="882.5" y="160" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Rimmer</text>
+<text x="882.5" y="183" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">algorithm</text>
+<polyline points="287,165 213,165" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="205,165 215.0,169.5 215.0,160.5" fill="#008c00"/>
+<polyline points="542,165 468,165" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="460,165 470.0,169.5 470.0,160.5" fill="#008c00"/>
+<polyline points="713,165 787,165" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="795,165 785.0,160.5 785.0,169.5" fill="#008c00"/>
+<text x="245" y="155" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">SOLVES</text>
+<text x="500" y="155" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">PART-OF</text>
+<text x="755" y="155" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">USES</text>
+<rect x="32" y="234" width="171" height="70" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="117.5" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Faithful answers</text>
+<text x="117.5" y="287" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">quality</text>
+<rect x="287" y="234" width="171" height="70" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="372.5" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">LLM judge</text>
+<text x="372.5" y="287" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">evaluation-method</text>
+<rect x="542" y="234" width="171" height="70" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="627.5" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">2 Run the judge</text>
+<text x="627.5" y="287" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">method-step</text>
+<rect x="797" y="234" width="171" height="70" rx="9" fill="#e8f3e6" stroke="#008c00" stroke-width="2"/>
+<text x="882.5" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Faithfulness</text>
+<text x="882.5" y="287" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">metric</text>
+<polyline points="287,269 213,269" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="205,269 215.0,273.5 215.0,264.5" fill="#008c00"/>
+<polyline points="542,269 468,269" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="460,269 470.0,273.5 470.0,264.5" fill="#008c00"/>
+<polyline points="713,269 787,269" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="795,269 785.0,264.5 785.0,273.5" fill="#008c00"/>
+<text x="245" y="259" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">SOLVES</text>
+<text x="500" y="259" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">PART-OF</text>
+<text x="755" y="259" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">USES</text>
+<rect x="32" y="338" width="171" height="70" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="117.5" y="368" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Lower LLM bill</text>
+<text x="117.5" y="391" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">cost</text>
+<rect x="287" y="338" width="171" height="70" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="372.5" y="368" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">LLM cost cutting</text>
+<text x="372.5" y="391" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">optimization-method</text>
+<rect x="542" y="338" width="171" height="70" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="627.5" y="368" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">2 Cache prompts</text>
+<text x="627.5" y="391" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">method-step</text>
+<rect x="797" y="338" width="171" height="70" rx="9" fill="#e8f3e6" stroke="#008c00" stroke-width="2"/>
+<text x="882.5" y="368" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16.5" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Prompt caching</text>
+<text x="882.5" y="391" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="middle" xml:space="preserve">technique</text>
+<polyline points="287,373 213,373" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="205,373 215.0,377.5 215.0,368.5" fill="#008c00"/>
+<polyline points="542,373 468,373" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="460,373 470.0,377.5 470.0,368.5" fill="#008c00"/>
+<polyline points="713,373 787,373" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="795,373 785.0,368.5 785.0,377.5" fill="#008c00"/>
+<text x="245" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">SOLVES</text>
+<text x="500" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">PART-OF</text>
+<text x="755" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">USES</text>
+<text x="32" y="446" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">Build the first one, then reuse it: the questions stay the same.</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="724" viewBox="0 0 1000 724">
+<rect x="1" y="1" width="998" height="722" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">A step is a use, an algorithm is a thing</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">Steps belong to one method. Algorithms are shared, and a method can be used as a step of another method.</text>
+<rect x="32" y="196" width="338" height="434" rx="12" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<rect x="116" y="96" width="170" height="44" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="201" y="124" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="middle" xml:space="preserve">puzzle/3x3</text>
+<polyline points="201,212 201,152" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="201,144 196.5,154.0 205.5,154.0" fill="#008c00"/>
+<text x="213" y="176" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">SOLVES</text>
+<rect x="52" y="212" width="298" height="60" rx="9" fill="#fff" stroke="#008c00" stroke-width="2.6"/>
+<text x="68" y="237" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">3x3 Corners First</text>
+<text x="68" y="259" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="start" xml:space="preserve">IS solving-method</text>
+<text x="336" y="237" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="end" xml:space="preserve">pb: 65 s</text>
+<rect x="650" y="196" width="318" height="434" rx="12" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<rect x="724" y="96" width="170" height="44" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="809" y="124" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#22303c" text-anchor="middle" xml:space="preserve">puzzle/4x4</text>
+<polyline points="809,212 809,152" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="809,144 804.5,154.0 813.5,154.0" fill="#008c00"/>
+<text x="821" y="176" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">SOLVES</text>
+<rect x="670" y="212" width="278" height="60" rx="9" fill="#fff" stroke="#008c00" stroke-width="2.6"/>
+<text x="686" y="237" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">4x4 Beginner</text>
+<text x="686" y="259" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#c77700" text-anchor="start" xml:space="preserve">IS solving-method</text>
+<text x="934" y="237" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="end" xml:space="preserve">pb: 290 s</text>
+<text x="495" y="118" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#6b7885" text-anchor="middle" xml:space="preserve">free entities: any Notebook</text>
+<text x="495" y="137" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#6b7885" text-anchor="middle" xml:space="preserve">can refer to them</text>
+<rect x="410" y="290" width="180" height="340" rx="12" fill="#e8f3e6" stroke="#008c00" stroke-width="2"/>
+<text x="500" y="313" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">ALGORITHMS</text>
+<rect x="430" y="328" width="140" height="50" rx="9" fill="#fff" stroke="#008c00" stroke-width="2"/>
+<text x="500" y="359" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Sune</text>
+<rect x="430" y="404" width="140" height="50" rx="9" fill="#fff" stroke="#008c00" stroke-width="2"/>
+<text x="500" y="435" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Rimmer</text>
+<rect x="430" y="480" width="140" height="50" rx="9" fill="#fff" stroke="#008c00" stroke-width="2"/>
+<text x="500" y="511" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Mumínek</text>
+<rect x="430" y="556" width="140" height="50" rx="9" fill="#fff" stroke="#008c00" stroke-width="2"/>
+<text x="500" y="587" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Fifi</text>
+<polyline points="68,272 68,353 78,353" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="86,353 76.0,348.5 76.0,357.5" fill="#008c00"/>
+<rect x="88" y="328" width="262" height="50" rx="9" fill="#fff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="102" y="359" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">3</text>
+<text x="128" y="359" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Yellow corners</text>
+<polyline points="68,272 68,429 78,429" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="86,429 76.0,424.5 76.0,433.5" fill="#008c00"/>
+<rect x="88" y="404" width="262" height="50" rx="9" fill="#fff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="102" y="435" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">8</text>
+<text x="128" y="435" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Yellow tooth</text>
+<polyline points="68,272 68,505 78,505" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="86,505 76.0,500.5 76.0,509.5" fill="#008c00"/>
+<rect x="88" y="480" width="262" height="50" rx="9" fill="#fff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="102" y="511" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">11</text>
+<text x="128" y="511" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">E-ring orientation</text>
+<polyline points="932,272 932,353 922,353" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="914,353 924.0,357.5 924.0,348.5" fill="#008c00"/>
+<rect x="670" y="328" width="242" height="50" rx="9" fill="#fff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="684" y="359" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">1</text>
+<text x="710" y="359" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Centers</text>
+<polyline points="932,272 932,429 922,429" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="914,429 924.0,433.5 924.0,424.5" fill="#008c00"/>
+<rect x="670" y="404" width="242" height="50" rx="9" fill="#fff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="684" y="435" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">3</text>
+<text x="710" y="435" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Solve as 3x3</text>
+<polyline points="932,272 932,581 922,581" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="914,581 924.0,585.5 924.0,576.5" fill="#008c00"/>
+<rect x="670" y="556" width="242" height="50" rx="9" fill="#fff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="684" y="587" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">4</text>
+<text x="710" y="587" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Tooth parity</text>
+<text x="88" y="584" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">... 12 steps in total</text>
+<text x="670" y="509" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">... 5 steps in total</text>
+<polyline points="350,353 420,353" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="428,353 418.0,348.5 418.0,357.5" fill="#008c00"/>
+<polyline points="350,429 420,429" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="428,429 418.0,424.5 418.0,433.5" fill="#008c00"/>
+<polyline points="350,517 420,517" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="428,517 418.0,512.5 418.0,521.5" fill="#008c00"/>
+<polyline points="350,493 390,493 390,444 420,444" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="428,444 418.0,439.5 418.0,448.5" fill="#008c00"/>
+<polyline points="670,581 580,581" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="572,581 582.0,585.5 582.0,576.5" fill="#008c00"/>
+<polyline points="670,429 620,429 620,242 360,242" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="352,242 362.0,246.5 362.0,237.5" fill="#008c00"/>
+<text x="495" y="232" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">USES a whole method</text>
+<text x="390" y="343" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">USES</text>
+<text x="620" y="571" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">USES</text>
+<text x="32" y="664" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">Dashed: one anchor on the method</text>
+<text x="32" y="686" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">makes all its steps PART-OF it.</text>
+<text x="410" y="664" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Rimmer is described once,</text>
+<text x="410" y="686" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">two steps use it.</text>
+<text x="650" y="664" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">The number belongs to the step,</text>
+<text x="650" y="686" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">not to what the step uses.</text>
+</svg>
