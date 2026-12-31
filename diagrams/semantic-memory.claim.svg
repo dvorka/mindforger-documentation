@@ -4,24 +4,24 @@
 <text x="32" y="92" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">RELATIONSHIP</text>
 <text x="170" y="92" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">connects a thing with another thing</text>
 <rect x="32" y="106" width="330" height="48" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="197.0" y="135.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">books/nudge</text>
+<text x="197.0" y="135.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">books/project-hail-mary</text>
 <text x="197.0" y="176" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">subject - what it is about</text>
 <rect x="376" y="106" width="200" height="48" rx="9" fill="#e8f5e6" stroke="#008c00" stroke-width="2"/>
 <text x="476.0" y="135.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">WRITTEN-BY</text>
 <text x="476.0" y="176" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" xml:space="preserve">relationship type</text>
 <rect x="590" y="106" width="330" height="48" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="755.0" y="135.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">person/richard-thaler</text>
+<text x="755.0" y="135.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">person/andy-weir</text>
 <text x="755.0" y="176" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">target</text>
 <text x="32" y="216" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">ATTRIBUTE</text>
 <text x="140" y="216" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">gives a thing a value</text>
 <rect x="32" y="230" width="330" height="48" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="197.0" y="259.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">books/nudge</text>
+<text x="197.0" y="259.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">books/project-hail-mary</text>
 <text x="197.0" y="300" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">subject</text>
 <rect x="376" y="230" width="200" height="48" rx="9" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2"/>
 <text x="476.0" y="259.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">pages:</text>
 <text x="476.0" y="300" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#7b3fa0" text-anchor="middle" xml:space="preserve">attribute</text>
 <rect x="590" y="230" width="330" height="48" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2"/>
-<text x="755.0" y="259.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">293</text>
+<text x="755.0" y="259.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="18" fill="#22303c" text-anchor="middle" xml:space="preserve">476</text>
 <text x="755.0" y="300" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">value</text>
 <text x="32" y="340" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">QUALIFIERS</text>
 <text x="146" y="340" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#6b7885" text-anchor="start" xml:space="preserve">optional details at the end of any claim</text>

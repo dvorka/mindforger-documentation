@@ -9,10 +9,10 @@
 <text x="92" y="148" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">What do I want to ask?</text>
 <rect x="48" y="168" width="260" height="178" rx="8" fill="#ffffff" stroke="#7b3fa0" stroke-width="1.5"/>
 <text x="60" y="200" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Which books did</text>
-<text x="60" y="230" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Daniel Kahneman write?</text>
+<text x="60" y="230" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Arthur C. Clarke write?</text>
 <text x="60" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve"></text>
 <text x="60" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">?b WRITTEN-BY</text>
-<text x="60" y="320" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  books/daniel-kahneman</text>
+<text x="60" y="320" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  books/arthur-c-clarke</text>
 <polyline points="326.0,230.0 344.0,230.0" fill="none" stroke="#7b3fa0" stroke-width="3" stroke-linejoin="round"/>
 <polygon points="352.0,230.0 342.0,225.5 342.0,234.5" fill="#7b3fa0"/>
 <rect x="354" y="96" width="292" height="268" rx="12" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
@@ -34,10 +34,10 @@
 <text x="736" y="127" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">DATA</text>
 <text x="736" y="148" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">What do I write down?</text>
 <rect x="692" y="168" width="260" height="178" rx="8" fill="#ffffff" stroke="#008c00" stroke-width="1.5"/>
-<text x="704" y="200" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Thinking, Fast and Slow</text>
+<text x="704" y="200" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">Rendezvous with Rama</text>
 <text x="704" y="230" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  IS book</text>
 <text x="704" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  WRITTEN-BY</text>
-<text x="704" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">    books/daniel-kahneman</text>
+<text x="704" y="290" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">    books/arthur-c-clarke</text>
 <text x="704" y="320" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16.5" fill="#22303c" text-anchor="start" xml:space="preserve">  rating: 5</text>
 <polyline points="822.0,366.0 822.0,420.0 178.0,420.0 178.0,376.0" fill="none" stroke="#7b3fa0" stroke-width="2.6" stroke-linejoin="round"/>
 <polygon points="178.0,368.0 173.5,378.0 182.5,378.0" fill="#7b3fa0"/>

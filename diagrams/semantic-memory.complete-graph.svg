@@ -10,47 +10,47 @@
 <text x="495.0" y="121.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">mf/note</text>
 <rect x="32" y="220" width="290" height="304" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
 <rect x="32" y="220" width="290" height="50" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
-<text x="177.0" y="241" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Thinking, Fast and Slow</text>
-<text x="177.0" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/thinking-fast-and-slow</text>
+<text x="177.0" y="241" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Rendezvous with Rama</text>
+<text x="177.0" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/rendezvous-with-rama</text>
 <text x="46" y="294" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">rating: 5</text>
-<text x="46" y="316" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">pages: 499</text>
+<text x="46" y="316" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">pages: 256</text>
 <text x="46" y="338" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">finished: 2026-03-14</text>
-<text x="46" y="360" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/name: Thinking, Fast and Slow</text>
+<text x="46" y="360" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/name: Rendezvous with Rama</text>
 <text x="46" y="382" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/created: 2026-12-20 ...</text>
 <text x="46" y="404" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/modified: 2026-12-26 ...</text>
 <text x="46" y="426" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/read: 2026-12-27 ...</text>
 <text x="46" y="448" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/reads: 3</text>
 <text x="46" y="470" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/revision: 2</text>
 <text x="46" y="492" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/path: ...</text>
-<text x="46" y="514" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/description-length: 36</text>
+<text x="46" y="514" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/description-length: 51</text>
 <rect x="372" y="300" width="256" height="304" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
 <rect x="372" y="300" width="256" height="50" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
-<text x="500.0" y="321" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Nudge</text>
-<text x="500.0" y="340" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/nudge</text>
-<text x="386" y="374" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">pages: 293</text>
-<text x="386" y="396" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/name: Nudge</text>
+<text x="500.0" y="321" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Project Hail Mary</text>
+<text x="500.0" y="340" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/project-hail-mary</text>
+<text x="386" y="374" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">pages: 476</text>
+<text x="386" y="396" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/name: Project Hail Mary</text>
 <text x="386" y="418" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/created: 2026-12-20 ...</text>
 <text x="386" y="440" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/modified: 2026-12-26 ...</text>
 <text x="386" y="462" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/read: 2026-12-27 ...</text>
 <text x="386" y="484" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/reads: 3</text>
 <text x="386" y="506" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/revision: 2</text>
 <text x="386" y="528" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/path: ...</text>
-<text x="386" y="550" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/description-length: 105</text>
-<text x="386" y="572" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">tag: economics</text>
+<text x="386" y="550" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/description-length: 95</text>
+<text x="386" y="572" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">tag: space</text>
 <text x="386" y="594" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/missing: rating</text>
 <rect x="700" y="220" width="268" height="260" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
 <rect x="700" y="220" width="268" height="50" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
-<text x="834.0" y="241" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Daniel Kahneman</text>
-<text x="834.0" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/daniel-kahneman</text>
-<text x="714" y="294" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">born: 1934-03-05</text>
-<text x="714" y="316" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/name: Daniel Kahneman</text>
+<text x="834.0" y="241" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Arthur C. Clarke</text>
+<text x="834.0" y="260" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#1f7fc0" text-anchor="middle" xml:space="preserve">books/arthur-c-clarke</text>
+<text x="714" y="294" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#7b3fa0" text-anchor="start" xml:space="preserve">born: 1917-12-16</text>
+<text x="714" y="316" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/name: Arthur C. Clarke</text>
 <text x="714" y="338" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/created: 2026-12-20 ...</text>
 <text x="714" y="360" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/modified: 2026-12-26 ...</text>
 <text x="714" y="382" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/read: 2026-12-27 ...</text>
 <text x="714" y="404" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/reads: 3</text>
 <text x="714" y="426" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/revision: 2</text>
 <text x="714" y="448" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/path: ...</text>
-<text x="714" y="470" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/description-length: 45</text>
+<text x="714" y="470" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15.5" fill="#6b7885" text-anchor="start" xml:space="preserve">mf/description-length: 37</text>
 <polyline points="180.0,220.0 218.4,145.1" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
 <polygon points="222.0,138.0 213.4,144.9 221.4,149.0" fill="#c77700"/>
 <text x="192" y="176" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#c77700" text-anchor="end" font-weight="bold" xml:space="preserve">IS</text>
@@ -69,7 +69,7 @@
 <text x="508" y="190" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" font-weight="bold" xml:space="preserve">IS</text>
 <polyline points="628.0,330.0 690.6,303.2" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
 <polygon points="698.0,300.0 687.0,299.8 690.5,308.1" fill="#008c00"/>
-<text x="664" y="302" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">CITES</text>
+<text x="648" y="291" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">INSPIRED-BY</text>
 <polyline points="322.0,270.0 690.0,270.0" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
 <polygon points="698.0,270.0 688.0,265.5 688.0,274.5" fill="#008c00"/>
 <text x="600" y="263" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="middle" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>
@@ -84,7 +84,7 @@
 <text x="650" y="440" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="12.5" fill="#6b7885" text-anchor="middle" font-weight="bold" xml:space="preserve">NEXT</text>
 <rect x="700" y="622" width="268" height="50" rx="9" fill="#f1f4f6" stroke="#6b7885" stroke-width="2.2" stroke-dasharray="7 5"/>
 <text x="834.0" y="643" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">(free entity)</text>
-<text x="834.0" y="662" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">person/richard-thaler</text>
+<text x="834.0" y="662" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="14.5" fill="#6b7885" text-anchor="middle" xml:space="preserve">person/andy-weir</text>
 <polyline points="628.0,560.0 760.0,560.0 760.0,612.0" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
 <polygon points="760.0,620.0 764.5,610.0 755.5,610.0" fill="#008c00"/>
 <text x="770" y="596" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">WRITTEN-BY</text>

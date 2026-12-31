@@ -26,11 +26,11 @@
 <rect x="32" y="282" width="150" height="42" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
 <text x="107.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">book</text>
 <rect x="282" y="282" width="240" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="402.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Thinking, Fast ...</text>
+<text x="402.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Rendezvous with Rama</text>
 <rect x="652" y="282" width="164" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="734.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">D. Kahneman</text>
+<text x="734.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">A. C. Clarke</text>
 <rect x="860" y="282" width="108" height="42" rx="9" fill="#ffffff" stroke="#7b3fa0" stroke-width="2"/>
-<text x="914.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve">1934-03-05</text>
+<text x="914.0" y="308.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve">1917-12-16</text>
 <polyline points="282.0,303.0 192.0,303.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
 <polygon points="184.0,303.0 194.0,307.5 194.0,298.5" fill="#c77700"/>
 <text x="232" y="295" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#c77700" text-anchor="middle" font-weight="bold" xml:space="preserve">IS</text>
@@ -43,9 +43,9 @@
 <rect x="32" y="350" width="150" height="42" rx="20" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
 <text x="107.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">book</text>
 <rect x="282" y="350" width="240" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="402.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Nudge</text>
+<text x="402.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Project Hail Mary</text>
 <rect x="652" y="350" width="164" height="42" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
-<text x="734.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">R. Thaler</text>
+<text x="734.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Andy Weir</text>
 <rect x="860" y="350" width="108" height="42" rx="9" fill="#ffffff" stroke="#7b3fa0" stroke-width="2"/>
 <text x="914.0" y="376.6" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve">missing</text>
 <polyline points="282.0,371.0 192.0,371.0" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
@@ -59,5 +59,5 @@
 <text x="837" y="363" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="13" fill="#7b3fa0" text-anchor="middle" xml:space="preserve">born</text>
 <text x="976" y="304" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" xml:space="preserve"></text>
 <text x="32" y="432" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">RESULT</text>
-<text x="110" y="432" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="start" xml:space="preserve">1 row: Thinking, Fast and Slow. Nudge does not fit - nobody wrote down when its author was born.</text>
+<text x="110" y="432" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="start" xml:space="preserve">1 row: Rendezvous with Rama. Project Hail Mary does not fit - nobody wrote down when its author was born.</text>
 </svg>
