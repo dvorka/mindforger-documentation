@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<rect x="1" y="1" width="998" height="408" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Notebook shelves keep your Notebooks organized</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">Put together what belongs together, one Notebook can be on more shelves</text>
+<rect x="32" y="94" width="936" height="284" rx="12" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="52" y="124" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#c77700" text-anchor="start" font-weight="bold" xml:space="preserve">NOTEBOOK SHELVES</text>
+<rect x="52" y="144" width="896" height="100" rx="9" fill="#ffffff" stroke="#c77700" stroke-width="2"/>
+<text x="76" y="200" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Home</text>
+<rect x="196" y="160" width="232" height="60" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="312.0" y="195.78" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Books</text>
+<rect x="442" y="160" width="232" height="60" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="558.0" y="195.78" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Recipes</text>
+<rect x="688" y="160" width="232" height="60" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="804.0" y="195.78" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Travel</text>
+<polyline points="184,226 932,226" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="52" y="258" width="896" height="100" rx="9" fill="#ffffff" stroke="#c77700" stroke-width="2"/>
+<text x="76" y="314" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Work</text>
+<rect x="196" y="274" width="232" height="60" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="312.0" y="309.78" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Project</text>
+<rect x="442" y="274" width="232" height="60" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="558.0" y="309.78" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Meetings</text>
+<rect x="688" y="274" width="232" height="60" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="804.0" y="309.78" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Books</text>
+<polyline points="184,340 932,340" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

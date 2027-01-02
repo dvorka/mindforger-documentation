@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect x="1" y="1" width="998" height="638" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">MindForger basics</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">Write Notes, keep them in Notebooks, and put Notebooks on shelves</text>
+<rect x="32" y="94" width="276" height="300" rx="12" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="52" y="124" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">NOTE</text>
+<text x="52" y="146" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">a page</text>
+<rect x="362" y="94" width="276" height="300" rx="12" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="382" y="124" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">NOTEBOOK</text>
+<text x="382" y="146" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">a notepad with pages</text>
+<rect x="692" y="94" width="276" height="300" rx="12" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="712" y="124" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">WORKSPACE</text>
+<text x="712" y="146" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">the desk where your notepads are</text>
+<rect x="52" y="166" width="236" height="208" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="70" y="196" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Project Hail Mary</text>
+<polyline points="70,210 270,210" fill="none" stroke="#c9d2da" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="70" y="238" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" xml:space="preserve">A lone astronaut has to</text>
+<text x="70" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" xml:space="preserve">save the Earth.</text>
+<text x="70" y="316" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15.5" fill="#22303c" text-anchor="start" xml:space="preserve">Great book, lend it to Alice.</text>
+<rect x="382" y="166" width="236" height="208" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="400" y="196" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Books</text>
+<polyline points="400,210 600,210" fill="none" stroke="#c9d2da" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="400" y="222" width="200" height="24" rx="5" fill="#ffffff" stroke="#1f7fc0" stroke-width="1.2"/>
+<text x="412" y="238.93" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#22303c" text-anchor="start" xml:space="preserve">Fiction</text>
+<rect x="418" y="251" width="182" height="24" rx="5" fill="#ffffff" stroke="#1f7fc0" stroke-width="1.2"/>
+<text x="430" y="267.93" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#22303c" text-anchor="start" xml:space="preserve">Rendezvous with Rama</text>
+<rect x="418" y="280" width="182" height="24" rx="5" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="430" y="296.93" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Project Hail Mary</text>
+<rect x="400" y="309" width="200" height="24" rx="5" fill="#ffffff" stroke="#1f7fc0" stroke-width="1.2"/>
+<text x="412" y="325.93" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#22303c" text-anchor="start" xml:space="preserve">Authors</text>
+<rect x="418" y="338" width="182" height="24" rx="5" fill="#ffffff" stroke="#1f7fc0" stroke-width="1.2"/>
+<text x="430" y="354.93" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#22303c" text-anchor="start" xml:space="preserve">Arthur C. Clarke</text>
+<rect x="712" y="166" width="114" height="100" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="769.0" y="221.44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Books</text>
+<rect x="834" y="166" width="114" height="100" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="891.0" y="221.44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Recipes</text>
+<rect x="712" y="274" width="114" height="100" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="769.0" y="329.44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Project</text>
+<rect x="834" y="274" width="114" height="100" rx="9" fill="#ffffff" stroke="#1f7fc0" stroke-width="2"/>
+<text x="891.0" y="329.44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Meetings</text>
+<polyline points="308,244 350,244" fill="none" stroke="#1f7fc0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="360,244 350.0,248.5 350.0,239.5" fill="#1f7fc0"/>
+<text x="335.0" y="232" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#1f7fc0" text-anchor="middle" font-weight="bold" xml:space="preserve">in</text>
+<polyline points="638,244 680,244" fill="none" stroke="#1f7fc0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="690,244 680.0,248.5 680.0,239.5" fill="#1f7fc0"/>
+<text x="665.0" y="232" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#1f7fc0" text-anchor="middle" font-weight="bold" xml:space="preserve">in</text>
+<polyline points="830,394 830,428" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="830,438 834.5,428.0 825.5,428.0" fill="#c77700"/>
+<text x="844" y="422" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#c77700" text-anchor="start" font-weight="bold" xml:space="preserve">organized on</text>
+<rect x="32" y="440" width="936" height="168" rx="12" fill="#fff3df" stroke="#c77700" stroke-width="2"/>
+<text x="52" y="470" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="18" fill="#c77700" text-anchor="start" font-weight="bold" xml:space="preserve">NOTEBOOK SHELVES</text>
+<text x="52" y="492" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">a bookshelf for your Notebooks</text>
+<rect x="362" y="460" width="276" height="128" rx="9" fill="#ffffff" stroke="#c77700" stroke-width="2"/>
+<text x="380" y="488" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Home</text>
+<rect x="380" y="504" width="116" height="52" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="438.0" y="535.1" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Books</text>
+<rect x="504" y="504" width="116" height="52" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="562.0" y="535.1" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Recipes</text>
+<polyline points="380,562 620,562" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="672" y="460" width="276" height="128" rx="9" fill="#ffffff" stroke="#c77700" stroke-width="2"/>
+<text x="690" y="488" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Work</text>
+<rect x="690" y="504" width="116" height="52" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="748.0" y="535.1" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Project</text>
+<rect x="814" y="504" width="116" height="52" rx="9" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2"/>
+<text x="872.0" y="535.1" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">Meetings</text>
+<polyline points="690,562 930,562" fill="none" stroke="#c77700" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

@@ -110,19 +110,14 @@ This document _briefly_ describes key MindForger features.
 
 
 # Basics <!-- Metadata: type: Note; created: 2022-02-26 08:27:46; reads: 56; read: 2024-02-16 16:17:01; revision: 7; modified: 2024-02-13 08:16:32; -->
-![desktop](GETTING_STARTED.basic-concepts-overview.png)
+![MindForger basics: Note, Notebook, workspace and Notebook shelves](GETTING_STARTED.basics.png)
 
 MindForger uses the following terminology:
 
-* [Workspace](GETTING_STARTED.md#workspace)
-* [Notebook](GETTING_STARTED.md#notebook)
-* [Note](GETTING_STARTED.md#note)
-
-In short:
-
-* The MindForger [workspace](GETTING_STARTED.md#workspace) is analogous **the desktop** of an office desk.
-    * The MindForger [notebook](GETTING_STARTED.md#notebook) analogous to **a notepad** on the desktop.
-        * A MindForger [note](GETTING_STARTED.md#note) is analogous to **a page with the note** from a **notepad**.
+* A [Note](GETTING_STARTED.md#note) is like **a page** of a notepad.
+* A [Notebook](GETTING_STARTED.md#notebook) is like **a notepad**, it is an outline of Notes.
+* A [workspace](GETTING_STARTED.md#workspace) is like **the desktop** of your desk, it is where your Notebooks are.
+* A [Notebook shelf](GETTING_STARTED.md#notebook-shelf) is like **a bookshelf**, it is where you organize Notebooks.
 
 For more details see [Basics](GETTING_STARTED.md#basics) section in the [Getting Started](GETTING_STARTED.md) guide.
 

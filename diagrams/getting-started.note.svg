@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<rect x="1" y="1" width="998" height="378" rx="14" fill="#fff" stroke="#dde3e8" stroke-width="2"/>
+<text x="32" y="44" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="24" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">A Note is one thought</text>
+<text x="32" y="70" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="16" fill="#6b7885" text-anchor="start" xml:space="preserve">Give it a name and write what you want to remember</text>
+<rect x="32" y="94" width="640" height="254" rx="10" fill="#ffffff" stroke="#1f7fc0" stroke-width="2.2"/>
+<rect x="32" y="94" width="640" height="54" rx="10" fill="#e6f3fb" stroke="#1f7fc0" stroke-width="2.2"/>
+<text x="52" y="128" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="19" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">Project Hail Mary</text>
+<rect x="52" y="168" width="84" height="32" rx="16.0" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2"/>
+<text x="94.0" y="189.1" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">sci-fi</text>
+<rect x="146" y="168" width="84" height="32" rx="16.0" fill="#f4eafa" stroke="#7b3fa0" stroke-width="2"/>
+<text x="188.0" y="189.1" font-family="Ubuntu Mono, DejaVu Sans Mono, monospace" font-size="15" fill="#22303c" text-anchor="middle" font-weight="bold" xml:space="preserve">to-lend</text>
+<text x="52" y="236" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">A lone astronaut has to save the Earth.</text>
+<text x="52" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">Great book, lend it to Alice.</text>
+<text x="52" y="314" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" xml:space="preserve">See also</text>
+<text x="124" y="314" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#008c00" text-anchor="start" xml:space="preserve">Arthur C. Clarke</text>
+<polyline points="124,318 250,318" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="750" y="120" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#1f7fc0" text-anchor="start" font-weight="bold" xml:space="preserve">name</text>
+<text x="750" y="139" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">what it is about</text>
+<polyline points="682,121 736,121" fill="none" stroke="#1f7fc0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="750" y="183" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#7b3fa0" text-anchor="start" font-weight="bold" xml:space="preserve">tags</text>
+<text x="750" y="202" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">labels to find it by</text>
+<polyline points="682,184 736,184" fill="none" stroke="#7b3fa0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="750" y="245" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#22303c" text-anchor="start" font-weight="bold" xml:space="preserve">text</text>
+<text x="750" y="264" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">what you write</text>
+<polyline points="682,246 736,246" fill="none" stroke="#22303c" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="750" y="309" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="17" fill="#008c00" text-anchor="start" font-weight="bold" xml:space="preserve">link</text>
+<text x="750" y="328" font-family="Ubuntu, DejaVu Sans, sans-serif" font-size="14.5" fill="#6b7885" text-anchor="start" xml:space="preserve">to another Note</text>
+<polyline points="682,310 736,310" fill="none" stroke="#008c00" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
