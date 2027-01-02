@@ -64,7 +64,7 @@ of them. You will find shelves in menu `View/Notebook Shelves`.
 
 MindForger creates the first [workspace](#workspace) for you, so you can **skip this step**. If you want another one:
 
-1. open menu `Mind/New/Workspace`
+1. open menu `Knowledge/New/Workspace`
 1. type its name
 1. click <kbd>New</kbd>
 
@@ -86,7 +86,7 @@ MindForger creates the first [workspace](#workspace) for you, so you can **skip 
 ### Edit Note <!-- Metadata: type: Note; created: 2024-02-13 08:19:27; reads: 142; read: 2024-02-16 15:42:48; revision: 15; modified: 2024-02-14 08:12:21; -->
 1. **double click** the text of the [Note](#note)
 1. write
-1. click <kbd>Remember and Leave</kbd>
+1. click <kbd>Save & Leave</kbd>
 
 
 ### Fix Grammar with Wingman <!-- Metadata: type: Note; created: 2024-02-13 08:22:36; reads: 156; read: 2024-02-16 15:42:49; revision: 25; modified: 2024-02-14 08:33:34; -->
@@ -118,23 +118,23 @@ You can reorder [Notes](#note) at any time. Select a Note and choose from menu `
 [![Video: find Note](https://img.youtube.com/vi/a-i7EU58H7Y/0.jpg)](https://www.youtube.com/watch?v=a-i7EU58H7Y)
 
 1. open menu `View/Notebooks` to search all your [Notebooks](#notebook)
-1. open menu `Recall/Full-text Search`
+1. open menu `Find/Full-text Search`
 1. type a word you remember
 1. click <kbd>Search</kbd> and open the [Note](#note) you need
 
-Menu `Recall` can also find Notebooks and Notes by name or by tags.
+Menu `Find` can also find Notebooks and Notes by name or by tags.
 
 
 # Delete Notebook <!-- Metadata: type: Note; created: 2024-02-13 08:20:07; reads: 89; read: 2024-02-16 15:42:56; revision: 19; modified: 2024-02-16 15:29:26; -->
 [![Video: delete Notebook](https://img.youtube.com/vi/gtGbCdb_7c8/0.jpg)](https://www.youtube.com/watch?v=gtGbCdb_7c8)
 
 1. open the [Notebook](#notebook)
-1. open menu `Notebook/Forget`
+1. open menu `Notebook/Deprecate`
 1. click <kbd>Yes</kbd>
 
-Changed your mind? A forgotten Notebook is not lost, it is in [Limbo](USER_DOCUMENTATION.md#limbo).
+Changed your mind? A deprecated Notebook is not lost, it is in [Limbo](USER_DOCUMENTATION.md#limbo).
 
-⚠ A forgotten **Note** is gone for good, together with all Notes below it.
+⚠ A deleted **Note** is gone for good, together with all Notes below it.
 
 
 # Video tutorials <!-- Metadata: type: Note; created: 2024-02-13 18:29:52; reads: 45; read: 2024-02-16 14:06:27; revision: 11; modified: 2024-02-14 08:21:15; -->

@@ -23,7 +23,7 @@ Where do you keep your **private remarks** like ideas, personal plans, exam prep
       [learning](USER_DOCUMENTATION.md#learning),
       [recalling](USER_DOCUMENTATION.md#search),
       [recognition](USER_DOCUMENTATION.md#recognize-what-matters),
-      [associations](USER_DOCUMENTATION.md#autolinking--associate-as-you-read),
+      [associations](USER_DOCUMENTATION.md#tayr--think-as-you-read),
       [forgetting](USER_DOCUMENTATION.md#forgetting) - in order to achieve
       synergy with your mind to make your searching, reading and writing
       more productive.
